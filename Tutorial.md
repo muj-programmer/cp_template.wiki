@@ -26,7 +26,7 @@ sh install https://github.com/username/repo_name.git
 
 ![example-run-gif](https://res.cloudinary.com/nebula-cloud/image/upload/v1566821925/github_cp_template/hszyg1dcxko3ngjdktno.gif)
 
-__Note:__ you should an initial commit in your local as well as remote repo.
+__Note:__ you should see an initial commit in your local as well as remote repo.
 
 ![repo-push](https://res.cloudinary.com/nebula-cloud/image/upload/v1566822162/github_cp_template/mcy6vuxnniokgf92v4so.png)
 
